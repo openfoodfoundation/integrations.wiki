@@ -30,8 +30,7 @@ It's basically out of memory. Since all the n8n instances for OFN share storage 
 
 **What to do (general):**
 
-- Optimise your workflow by following the tips mentioned in #n8n good practices (WIP) to reduce the memory consumption/requirement.
-- Split the workflow into multiple sub workflows if possible to split the memory consumption/requirement
+- Optimise your workflow by following the tips mentioned in **#n8n good practices (to be added soon)** to reduce the memory consumption/requirement.
 - Memory allocated to n8n can be increased, but there is a cost for it. Post in n8n group if the above steps don’t solve the problem. Someone may be able to help.
 
 ## Issue: n8n is unavailable
