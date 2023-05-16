@@ -18,7 +18,7 @@ Package Version (16th May 2023): v2.42.0
 
 # N8N Troubleshooting Guide (DRAFT VERSION)
 
-In this page we will talk about the steps to take when n8n crashes, is unavailable, or doesn’t respond. To see common issues in a workflow or specific modules, see #common issues, tips, and tricks page.
+In this page we will talk about the steps to take when n8n crashes, is unavailable, or doesn’t respond. To see common issues in a workflow or specific modules, see [Common Issues,Tips, and Tricks page](https://ofn-user-guide.gitbook.io/ofn-api-handbook/tips-tricks-and-common-issues) in API handbook.
 
 ## Issue: n8n becomes unresponsive when you run a workflow
 
