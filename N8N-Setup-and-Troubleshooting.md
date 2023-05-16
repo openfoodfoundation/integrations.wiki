@@ -20,9 +20,7 @@ Package Version (16th May 2023): v2.42.0
 
 In this page we will talk about the steps to take when n8n crashes, is unavailable, or doesn’t respond. To see common issues in a workflow or specific modules, see #common issues, tips, and tricks page.
 
-## n8n becomes unresponsive when you run a workflow
-
-**Issue:**
+## Issue: n8n becomes unresponsive when you run a workflow
 
 Sometimes while running a big workflow (**ex.** getting few thousand products via the GET Bulk Products API call), n8n may become unresponsive. It will be stuck at one node for a long time or show an error. Sometime, it will say “*The workflow execution is probably still running but it may have crashed and n8n cannot safely tell*”, when you try to stop the workflow.
 
@@ -36,7 +34,7 @@ It's basically out of memory. Since all the n8n instances for OFN share storage 
 - Split the workflow into multiple sub workflows if possible to split the memory consumption/requirement
 - Memory allocated to n8n can be increased, but there is a cost for it. Post in n8n group if the above steps don’t solve the problem. Someone may be able to help.
 
-## n8n is unavailable
+## Issue: n8n is unavailable
 
 n8n can become unavailable or crash due to a variety of issues (out of space in cloudron, memory issues, cloudron is down, or simply a bug). In these cases n8n will be unavailable for any of the instances. Active/Scheduled workflow will **not** run.
 
