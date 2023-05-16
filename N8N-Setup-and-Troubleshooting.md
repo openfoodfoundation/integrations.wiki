@@ -35,7 +35,7 @@ It's basically out of memory. Since all the n8n instances for OFN share storage 
 
 ## Issue: n8n is unavailable
 
-n8n can become unavailable or crash due to a variety of issues (out of space in cloudron, memory issues, cloudron is down, or simply a bug). In these cases n8n will be unavailable for any of the instances. Active/Scheduled workflow will **not** run.
+n8n can become unavailable or crash due to a variety of issues (out of space in cloudron, memory issues, cloudron is down, or simply a bug). In these cases n8n will be unavailable for all the instances. Active/Scheduled workflow will **not** run.
 
 **Note:** OFN is hosting n8n on Cloudron. Therefore, if Cloudron is down, n8n will also be unreachable.
 
