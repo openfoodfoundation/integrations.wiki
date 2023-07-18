@@ -16,7 +16,7 @@ Package Version (16th May 2023): v2.42.0
 
 **Backup:** Automatic Backup has been turned off due to past crashes (It will be turned on once an alternative location for backup is decided - ongoing priority task). n8n still creates backup every time the app is updated. 
 
-# N8N Troubleshooting Guide (DRAFT VERSION)
+# N8N Troubleshooting Guide 
 
 In this page we will talk about the steps to take when n8n crashes, is unavailable, or doesn’t respond. To see common issues in a workflow or specific modules, see [Common Issues,Tips, and Tricks page](https://ofn-user-guide.gitbook.io/ofn-api-handbook/tips-tricks-and-common-issues) in API handbook.
 
